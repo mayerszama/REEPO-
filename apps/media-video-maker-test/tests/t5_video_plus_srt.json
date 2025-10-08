@@ -1,0 +1,17 @@
+{
+  "files": [
+    {
+      "id": "vid",
+      "type": "video",
+      "src": "/root/media-video-maker-test/assets/Test video Main.mp4",
+      "durationSec": 10
+    }
+  ],
+  "transcribeAudio": false,
+  "burnSubtitles": true,
+  "subtitleFile": "/root/media-video-maker-test/assets/test_voice.srt",
+  "outputPath": "/root/media-video-maker-test/Видео тесты проекта/t5_video_srt.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30
+}

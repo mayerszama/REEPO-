@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "id": "test_photo_05",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 12
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "effects": [
+    {
+      "kind": "zoom",
+      "startSec": 0,
+      "endSec": 4,
+      "params": {
+        "startScale": 1.0,
+        "endScale": 1.2,
+        "cx": 0.5,
+        "cy": 0.5
+      }
+    },
+    {
+      "kind": "fade",
+      "startSec": 0,
+      "endSec": 2,
+      "params": {
+        "type": "in"
+      }
+    },
+    {
+      "kind": "fade",
+      "startSec": 10,
+      "endSec": 12,
+      "params": {
+        "type": "out"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 10,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "video1",
+      "type": "video",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250807_0037_No Prompt Available_loop_01k20hmw2zfzqrgr5xm3sftb72.mp4",
+      "trimStart": 0,
+      "trimEnd": 10
+    }
+  ],
+  "timeline": {
+    "base": [
+      {
+        "type": "video",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250807_0037_No Prompt Available_loop_01k20hmw2zfzqrgr5xm3sftb72.mp4"
+      }
+    ]
+  },
+  "music": "/root/media-video-maker-test/assets/CRIME_MATERIAL/5bd0ce7d8fca398.mp3",
+  "musicVolumeDb": -12,
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "voiceFile": "/root/media-video-maker-test/assets/CRIME_MATERIAL/5bd0ce7d8fca398.mp3"
+}

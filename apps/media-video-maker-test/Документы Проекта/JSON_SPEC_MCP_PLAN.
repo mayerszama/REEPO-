@@ -1,0 +1,401 @@
+# MCP Plan JSON — Полная спецификация v2.0
+
+## 1. ОСНОВНЫЕ ПРИНЦИПЫ
+
+1. **Длительность видео = длительность озвучки**
+   - Если есть TTS/voiceFile → видео обрезается по длине озвучки
+   - Если нет озвучки → используются времена из JSON
+
+2. **Порядок обработки слоев**:
+   1. Базовое видео (слайдшоу)
+   2. Эффекты (zoom, fade, vhs, retro)
+   3. Видео-оверлеи (blend режимы)
+   4. Текстовые оверлеи
+   5. Субтитры
+
+3. **Пути к файлам**:
+   - Абсолютные: `/abs/path/file.mp4`
+   - HTTP/HTTPS URLs
+   - Поддерживаемые форматы:
+     - Видео: mp4, mov, mkv
+     - Фото: jpg, png, webp
+     - Аудио: mp3, wav
+     - Субтитры: srt, ass
+     - LUT: cube
+
+## 2. МИНИМАЛЬНЫЙ ВАЛИДНЫЙ ПРИМЕР
+
+```json
+{
+  "files": [
+    { "id": "img01", "src": "/abs/01.jpg", "type": "photo", "durationSec": 2 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4"
+}
+```
+
+## 3. ПОЛНАЯ СТРУКТУРА JSON
+
+### 3.1 Базовые настройки
+```typescript
+{
+  // Обязательные поля
+  "files": Array<{
+    id: string,                    // Уникальный ID
+    src: string,                   // Путь к файлу
+    type: "photo" | "video",       // Тип медиа (default: "photo")
+    durationSec?: number,          // Длительность для фото
+    trimStart?: number,            // Для видео: начало обрезки
+    trimEnd?: number,              // Для видео: конец обрезки
+    group?: string                 // Группировка (опционально)
+  }>,
+
+  // Размеры и формат (с дефолтами)
+  "width": number,                 // default: 1080
+  "height": number,                // default: 1920
+  "fps": number,                   // default: 30
+  "durationPerPhoto": number,      // default: 2.0
+  "outputFormat": "mp4" | "mov"    // default: "mp4"
+}
+```
+
+### 3.2 Аудио и озвучка
+```typescript
+{
+  // Музыка
+  "music"?: string,                // Путь к музыке
+  "musicVolumeDb": number,         // Громкость музыки (default: -6)
+
+  // Ducking (автоприглушение музыки под голос)
+  "ducking": {
+    "enabled": boolean,            // default: true
+    "musicDuckDb": number,         // Уровень приглушения (default: 8)
+    "threshold": number,           // Порог срабатывания (default: 0.05)
+    "ratio": number,               // Степень компрессии (default: 8)
+    "attack": number,              // Время атаки (default: 5ms)
+    "release": number              // Время возврата (default: 250ms)
+  },
+
+  // TTS (Text-to-Speech)
+  "tts"?: {
+    "provider": "kokoro" | "openai" | "none",  // default: "none"
+    "endpoint"?: string,           // Кастомный endpoint (для kokoro: http://kokoro-tts:8001)
+    "voice": string,               // default: "af_heart" (kokoro), "alloy" (openai)
+    "model": string,               // default: "gpt-4o-mini-tts" (openai only)
+    "format": "mp3" | "wav",       // default: "wav" (kokoro), "mp3" (openai)
+    "speed": number,               // default: 1.0
+    "pitch"?: number,              // [-2..2], default: 0 (openai only)
+    "cleanAudio"?: boolean         // Очистка шумов (default: false)
+  },
+  "ttsText"?: string,             // Текст для озвучки
+  "voiceFile"?: string            // Готовый файл озвучки
+}
+```
+
+### 3.3 Субтитры
+```typescript
+{
+  "transcribeAudio": boolean,      // Создавать субтитры (default: false)
+  "burnSubtitles": boolean,        // Вшивать в видео (default: false)
+  
+  "subtitleStyle"?: {
+    "font"?: string,              // Шрифт
+    "size"?: number,              // Размер
+    "color"?: string,             // Цвет текста
+    "background"?: string,        // Цвет фона
+    "outline"?: {
+      "enabled": boolean,         // default: true
+      "width": number,           // default: 2
+      "color": string            // default: "#000000"
+    },
+    "alignment": "top" | "bottom",  // Позиция
+    "marginV"?: number            // Отступ по вертикали
+  }
+}
+```
+
+### 3.4 Эффекты
+```typescript
+{
+  "effects"?: Array<
+    // Масштабирование
+    {
+      "kind": "zoom",
+      "startSec": number,          // Начало эффекта
+      "endSec": number,            // Конец эффекта
+      "params": {
+        "scale": number,           // default: 1.1
+        "duration": number,        // default: 2
+        "start": number,           // default: 0
+        "startScale": number,      // default: 1.0
+        "endScale": number,        // default: 1.2
+        "cx": number,              // Центр X [0..1], default: 0.5
+        "cy": number               // Центр Y [0..1], default: 0.5
+      }
+    } |
+    // Затухание
+    {
+      "kind": "fade",
+      "startSec": number,
+      "endSec": number,
+      "params": {
+        "type": "in" | "out",
+        "duration": number,        // default: 1
+        "start": number           // default: 0
+      }
+    } |
+    // VHS эффект
+    {
+      "kind": "vhs",
+      "startSec": number,
+      "endSec": number,
+      "params"?: {
+        "noise": number,           // [5..40], default: 20
+        "chroma": number,          // [0..5], default: 2
+        "contrast": number,        // default: 1.05
+        "saturation": number       // default: 1.15
+      }
+    } |
+    // Ретро эффект
+    {
+      "kind": "retro",
+      "startSec": number,
+      "endSec": number,
+      "params"?: {
+        "vignette": number,        // default: Math.PI/5
+        "grain": number,           // default: 5
+        "saturation": number,      // default: 0.95
+        "contrast": number,        // default: 1.05
+        "gamma": number            // default: 0.98
+      }
+    } |
+    // Кастомный эффект
+    {
+      "kind": "custom",
+      "startSec": number,
+      "endSec": number,
+      "filter": string            // FFmpeg фильтр
+    }
+  >
+}
+```
+
+### 3.5 Оверлеи
+```typescript
+{
+  // Видео-оверлеи
+  "videoOverlays"?: Array<{
+    "type": "effect",
+    "file": string,               // Путь к видео
+    "blendMode": "overlay" | "screen" | "multiply" | "softlight" | 
+                "hardlight" | "lighten" | "darken" | "add" | "subtract",
+    "start": number,              // Начало (сек)
+    "end": number,                // Конец (сек)
+    "opacity": number,            // [0..1], default: 1.0
+    "position": "top" | "bottom" | "center" | "left" | "right",
+    "scale": number,              // [0.1..3], default: 1.0
+    "rotation": number            // Градусы, default: 0
+  }>,
+
+  // Текстовые оверлеи
+  "textOverlays"?: Array<{
+    "type": "text",
+    "text": string,               // Текст
+    "font": string,               // default: "Arial"
+    "size": number,               // [12..72], default: 24
+    "color": string,              // default: "#FFFFFF"
+    "background": string,         // default: "transparent"
+    "position": "top" | "bottom" | "center" | "left" | "right",
+    "start": number,              // Начало (сек)
+    "end": number,                // Конец (сек)
+    "animation"?: "fade_in" | "fade_out" | "slide_up" | "slide_down" |
+                 "slide_left" | "slide_right" | "zoom_in" | "zoom_out" |
+                 "typewriter" | "bounce" | "shake"
+  }>
+}
+```
+
+### 3.6 Дополнительные параметры
+```typescript
+{
+  // LUT (Look Up Table) для цветокоррекции
+  "lut"?: {
+    "file": string,               // Путь к .cube файлу
+    "intensity": number           // [0..1], default: 0.7
+  },
+
+  // Группировка файлов
+  "groups"?: Array<{
+    "group": string,              // ID группы
+    "durationSec": number         // Длительность группы
+  }>,
+
+  // Webhook для уведомлений
+  "webhook"?: {
+    "url": string                 // URL для уведомлений
+  }
+}
+```
+
+## 4. ВАЛИДАЦИЯ И ОГРАНИЧЕНИЯ
+
+### 4.1 Медиафайлы
+- Фото: максимум 50MB
+- Видео: максимум 500MB
+- Аудио: максимум 100MB
+- Поддерживаемые кодеки:
+  - Видео: h264, h265
+  - Аудио: aac, mp3, wav
+  - Контейнеры: mp4, mov, mkv
+
+### 4.2 Оптимизация
+- Автоматический анализ сложности сцен
+- Умное масштабирование и кадрирование
+- Оптимизация параметров кодирования
+- Параллельная обработка компонентов
+
+### 4.3 Приоритеты слоев
+1. Базовое видео (нижний слой)
+2. Эффекты применяются последовательно
+3. Видео-оверлеи в порядке списка
+4. Текстовые оверлеи поверх видео
+5. Субтитры (верхний слой)
+
+## 5. ПОЛНЫЙ ПРИМЕР
+
+```json
+{
+  "files": [
+    { "id": "img01", "src": "/abs/01.jpg", "type": "photo", "durationSec": 1 },
+    { "id": "vid01", "src": "/abs/clip.mp4", "type": "video", "trimStart": 0, "trimEnd": 5 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationPerPhoto": 2,
+  "outputFormat": "mp4",
+  
+  "music": "/abs/music.mp3",
+  "musicVolumeDb": -8,
+  "ducking": {
+    "enabled": true,
+    "musicDuckDb": 8,
+    "threshold": 0.05,
+    "ratio": 8,
+    "attack": 5,
+    "release": 250
+  },
+  
+  "tts": {
+    "provider": "kokoro",
+    "endpoint": "http://kokoro-tts:8001",
+    "voice": "af_heart",
+    "format": "wav",
+    "speed": 1.0
+  },
+  "ttsText": "Текст для озвучки",
+  
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "subtitleStyle": {
+    "font": "Arial",
+    "size": 40,
+    "alignment": "bottom",
+    "marginV": 150
+  },
+  
+  "effects": [
+    {
+      "kind": "zoom",
+      "startSec": 0,
+      "endSec": 3,
+      "params": {
+        "startScale": 1.05,
+        "endScale": 1.0,
+        "cx": 0.5,
+        "cy": 0.5
+      }
+    },
+    {
+      "kind": "fade",
+      "startSec": 0,
+      "endSec": 1,
+      "params": {
+        "type": "in",
+        "duration": 1,
+        "start": 0
+      }
+    },
+    {
+      "kind": "vhs",
+      "startSec": 0,
+      "endSec": 90
+    }
+  ],
+  
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "/abs/VHS01.mp4",
+      "blendMode": "overlay",
+      "start": 0,
+      "end": 90,
+      "opacity": 0.6,
+      "position": "center",
+      "scale": 1.0,
+      "rotation": 0
+    },
+    {
+      "type": "effect",
+      "file": "/abs/arrow.mov",
+      "blendMode": "screen",
+      "start": 0,
+      "end": 3,
+      "opacity": 0.9,
+      "position": "center"
+    }
+  ],
+  
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "ЗАГОЛОВОК",
+      "font": "Arial",
+      "size": 90,
+      "color": "#FFFFFF",
+      "background": "#000000",
+      "position": "top",
+      "start": 0,
+      "end": 5,
+      "animation": "fade_in"
+    },
+    {
+      "type": "text",
+      "text": "КОНФИДЕНЦИАЛЬНО",
+      "font": "Montserrat",
+      "size": 48,
+      "color": "#121212",
+      "background": "#FFFFFF",
+      "position": "bottom",
+      "start": 0,
+      "end": 5,
+      "animation": "slide_up"
+    }
+  ],
+  
+  "lut": {
+    "file": "/abs/noir.cube",
+    "intensity": 0.7
+  },
+  
+  "groups": [
+    { "group": "intro", "durationSec": 5 }
+  ],
+  
+  "webhook": {
+    "url": "https://example.com/webhook"
+  }
+}

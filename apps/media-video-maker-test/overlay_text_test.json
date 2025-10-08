@@ -1,0 +1,39 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 5,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "photo1",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (10).jpeg",
+      "durationSec": 5.0
+    }
+  ],
+  "timeline": {
+    "base": [
+      {
+        "type": "video",
+        "file": "[автосгенерированный слайдшоу]"
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "target": "top",
+      "text": "CRIMINAL TEST",
+      "startSec": 0,
+      "endSec": 5,
+      "position": { "x": 0, "y": 100 },
+      "style": {
+        "size": 48,
+        "color": "#FF0000",
+        "fontWeight": "bold"
+      }
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/CRIME_MATERIAL/5bd0ce7d8fca398.mp3",
+  "musicVolumeDb": -12
+}

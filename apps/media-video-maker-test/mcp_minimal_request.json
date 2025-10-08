@@ -1,0 +1,16 @@
+{
+  "files": [
+    { "id": "img01", "src": "/root/media-video-maker-test/assets/images/01.jpg", "type": "photo", "durationSec": 2 },
+    { "id": "img02", "src": "/root/media-video-maker-test/assets/images/02.jpg", "type": "photo", "durationSec": 2 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4",
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -10,
+  "tts": { "provider": "kokoro", "voice": "am_onyx", "format": "wav", "speed": 1.0 },
+  "ttsText": "Test narration for minimal plan.",
+  "transcribeAudio": true,
+  "burnSubtitles": true
+}

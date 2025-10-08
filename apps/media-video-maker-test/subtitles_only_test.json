@@ -1,0 +1,26 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 8,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "photo1",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (10).jpeg",
+      "durationSec": 8.0
+    }
+  ],
+  "timeline": {
+    "base": [
+      {
+        "type": "video",
+        "file": "[автосгенерированный слайдшоу]"
+      }
+    ]
+  },
+  "voiceFile": "/root/media-video-maker-test/test_voice.wav",
+  "transcribeAudio": true,
+  "burnSubtitles": true
+}

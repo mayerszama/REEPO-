@@ -1,0 +1,76 @@
+{
+  "name": "Пробное видео SKALA Media Video Maker",
+  "description": "Первый тестовый рендер для проверки пайплайна",
+  "timeline": {
+    "base": [
+      {
+        "type": "video",
+        "file": "assets/test_main.mp4",
+        "start": 0,
+        "end": 30
+      }
+    ],
+    "overlays": [
+      {
+        "type": "video",
+        "file": "assets/test_overlay.mp4",
+        "blendMode": "screen",
+        "start": 5,
+        "end": 25
+      }
+    ]
+  },
+  "subtitles": {
+    "engine": "whisper",
+    "file": "Документы Проекта/CRIME MATERIAL/._20250808_1322_Eerie Hospital Encounter_simple_compose_01k24fsxbjer0911vntx9hmmyq.mp4",
+    "language": "en",
+    "output": "Документы Проекта/subtitles.srt"
+  },
+  "tts": {
+    "engine": "kokoro",
+    "text": "This is a test video to demonstrate the SKALA Media Video Maker pipeline.",
+    "voice": "en_male_1",
+    "language": "en",
+    "output": "Документы Проекта/voiceover.mp3"
+  },
+  "text_overlays": [
+    {
+      "type": "text",
+      "text": "SKALA MEDIA VIDEO MAKER",
+      "position": "top",
+      "font": "Bebas Neue Pro Bold",
+      "size": 80,
+      "color": [
+        {"text": "SKALA", "color": "#FFD23F"},
+        {"text": "MEDIA", "color": "#FFFFFF"},
+        {"text": "VIDEO", "color": "#FF3B3B"},
+        {"text": "MAKER", "color": "#B6B6B6"}
+      ],
+      "start": 0,
+      "end": 10
+    },
+    {
+      "type": "text",
+      "text": "PROTOTYPE TEST VIDEO",
+      "position": "bottom",
+      "font": "Montserrat SemiBold",
+      "size": 52,
+      "color": [
+        {"text": "PROTOTYPE", "color": "#121212"},
+        {"text": "TEST", "color": "#E01F2A"},
+        {"text": "VIDEO", "color": "#121212"}
+      ],
+      "start": 20,
+      "end": 30
+    }
+  ],
+  "effects": {
+    "lut": null,
+    "vhs": true,
+    "retro": false
+  },
+  "output": {
+    "file": "out/final_test.mp4",
+    "quality": "proxy"
+  }
+}

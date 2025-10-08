@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "id": "image1",
+      "src": "assets/images/01.jpg",
+      "type": "image",
+      "trimStart": 0,
+      "trimEnd": 15
+    }
+  ],
+  "tts": {
+    "provider": "kokoro",
+    "endpoint": "http://127.0.0.1:8081"
+  },
+  "ttsText": "Это тест модуля TTS Kokoro. Проверяем создание озвучки и субтитров.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "outputPath": "output/tts_whisper_test.mp4",
+  "width": 1920,
+  "height": 1080
+}

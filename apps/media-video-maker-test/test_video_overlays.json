@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "id": "test_photo_04",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 10
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/VHS 01 Effect.mp4",
+      "blendMode": "overlay",
+      "start": 0,
+      "end": 5,
+      "opacity": 0.7
+    },
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/overlay_arrow.mov",
+      "blendMode": "screen",
+      "start": 3,
+      "end": 8,
+      "opacity": 0.8
+    }
+  ]
+}

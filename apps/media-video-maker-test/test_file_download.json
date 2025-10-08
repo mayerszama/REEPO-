@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "id": "test_url_image",
+      "src": "https://picsum.photos/1080/1920",
+      "type": "photo",
+      "durationSec": 5,
+      "download": true
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

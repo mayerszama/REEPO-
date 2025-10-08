@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "id": "test_nonexistent",
+      "src": "/root/media-video-maker-test/assets/images/nonexistent.jpg",
+      "type": "photo",
+      "durationSec": 3
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

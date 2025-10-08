@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "id": "image1",
+      "src": "assets/images/01.jpg",
+      "type": "photo",
+      "trimStart": 0,
+      "trimEnd": 10
+    }
+  ],
+  "tts": {
+    "provider": "kokoro",
+    "text": "Тестовое сообщение для проверки исправлений TTS."
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "outputPath": "output/test_validation.mp4",
+  "width": 1920,
+  "height": 1080
+}

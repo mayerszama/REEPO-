@@ -1,0 +1,28 @@
+{
+  "files": [
+    { "id": "crime_01", "type": "photo", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_01.jpeg", "durationSec": 10 },
+    { "id": "crime_02", "type": "photo", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_02.jpeg", "durationSec": 10 },
+    { "id": "crime_03", "type": "photo", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_03.jpeg", "durationSec": 10 },
+    { "id": "crime_04", "type": "photo", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_04.jpeg", "durationSec": 10 },
+    { "id": "crime_05", "type": "photo", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_05.jpeg", "durationSec": 10 },
+    { "id": "crime_06", "type": "photo", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_06.jpeg", "durationSec": 10 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 60,
+  "outputFormat": "mp4",
+  "music": "/root/media-video-maker-test/assets/background_music.mp3",
+  "musicVolumeDb": -8,
+  "ducking": { "enabled": true, "threshold": -20, "ratio": 0.3 },
+  "tts": { "provider": "kokoro", "text": "Detective Morgan entered the warehouse. Her flashlight cut through the dark. Evidence scattered across the cold floor. Fingerprints. Blood stains. A shattered window. Time was running out.", "voice": "en_male_1" },
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "textOverlays": [
+    { "type": "text", "text": "DETECTIVE MORGAN", "position": "top", "start": 0, "end": 8, "style": { "fontSize": 48, "color": "#FF0000", "fontWeight": "bold" } },
+    { "type": "text", "text": "CRIME SCENE", "position": "bottom", "start": 20, "end": 28, "style": { "fontSize": 42, "color": "#FFFFFF", "fontWeight": "bold" } }
+  ],
+  "videoOverlays": [
+    { "type": "effect", "file": "/root/media-video-maker-test/assets/test_overlay.mp4", "start": 0, "end": 60, "position": "center", "opacity": 0.3 }
+  ]
+}

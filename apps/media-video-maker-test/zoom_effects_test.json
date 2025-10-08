@@ -1,0 +1,38 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 6,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "photo1",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (10).jpeg",
+      "durationSec": 6.0
+    }
+  ],
+  "timeline": {
+    "base": [
+      {
+        "type": "video",
+        "file": "[автосгенерированный слайдшоу]"
+      }
+    ]
+  },
+  "effects": [
+    {
+      "kind": "zoom",
+      "startSec": 1,
+      "endSec": 5,
+      "params": {
+        "startScale": 1.0,
+        "endScale": 1.5,
+        "cx": 0.5,
+        "cy": 0.5
+      }
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/CRIME_MATERIAL/5bd0ce7d8fca398.mp3",
+  "musicVolumeDb": -12
+}

@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "id": "image1",
+      "src": "assets/images/01.jpg",
+      "type": "photo",
+      "trimStart": 0,
+      "trimEnd": 10
+    },
+    {
+      "id": "image2", 
+      "src": "assets/images/02.jpg",
+      "type": "photo", 
+      "trimStart": 10,
+      "trimEnd": 20
+    }
+  ],
+  "tts": {
+    "provider": "kokoro",
+    "endpoint": "http://127.0.0.1:8081"
+  },
+  "ttsText": "Это полный тест всех функций медиа-видео системы. Проверяем создание видео с TTS, субтитрами и эффектами.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "effects": [
+    {
+      "kind": "zoom",
+      "params": {
+        "start": 0,
+        "end": 5,
+        "type": "in"
+      }
+    },
+    {
+      "kind": "fade",
+      "params": {
+        "start": 5,
+        "end": 10,
+        "type": "in"
+      }
+    }
+  ],
+  "outputPath": "output/full_features_test.mp4",
+  "width": 1920,
+  "height": 1080
+}

@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "id": "test_photo_03",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 8
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "TOP OVERLAY",
+      "position": "top",
+      "font": "Arial",
+      "size": 40,
+      "color": "#FF0000",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "type": "text",
+      "text": "BOTTOM OVERLAY",
+      "position": "bottom",
+      "font": "Arial",
+      "size": 32,
+      "color": "#00FF00",
+      "start": 2,
+      "end": 6
+    },
+    {
+      "type": "text",
+      "text": "CENTER TEXT",
+      "position": "center",
+      "font": "Arial",
+      "size": 48,
+      "color": "#0000FF",
+      "start": 4,
+      "end": 8
+    }
+  ]
+}

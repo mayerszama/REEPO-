@@ -1,0 +1,168 @@
+{
+  "files": [
+    {
+      "id": "img01",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img02",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img03",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img04",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img05",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img06",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img07",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img08",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img09",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img10",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img11",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img12",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img13",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img14",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img15",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img16",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img17",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img18",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img19",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 2
+    },
+    {
+      "id": "img20",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 2
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4",
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -10,
+  "tts": {
+    "provider": "kokoro",
+    "voice": "am_onyx",
+    "text": "Detective Morgan stepped into the rain-soaked alley, neon bleeding across the puddles like spilled secrets... the city would finally tell the truth.",
+    "format": "wav",
+    "speed": 1.0
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/VHS 01 Effect.mp4",
+      "blendMode": "overlay",
+      "start": 0,
+      "end": 90,
+      "opacity": 0.6,
+      "position": "center"
+    },
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/VHS 02 Effect.mp4",
+      "blendMode": "softlight",
+      "start": 0,
+      "end": 90,
+      "opacity": 0.5,
+      "position": "center"
+    },
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/overlay_arrow.mov",
+      "blendMode": "screen",
+      "start": 0,
+      "end": 3,
+      "opacity": 0.9,
+      "position": "center"
+    }
+  ]
+}

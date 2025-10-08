@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "id": "slide1",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "trimStart": 0,
+      "trimEnd": 10
+    },
+    {
+      "id": "slide2",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "trimStart": 10,
+      "trimEnd": 20
+    },
+    {
+      "id": "slide3",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "trimStart": 20,
+      "trimEnd": 35
+    },
+    {
+      "id": "slide4",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "trimStart": 35,
+      "trimEnd": 50
+    }
+  ],
+  "tts": {
+    "provider": "kokoro",
+    "endpoint": "http://127.0.0.1:8081"
+  },
+  "ttsText": "Это полный тест всех функций Media Video Maker: озвучка, субтитры, эффекты zoom и fade, текстовая оверлей. Все работают синхронизированно.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "effects": [
+    {
+      "kind": "zoom",
+      "params": {
+        "start": 0,
+        "end": 15,
+        "type": "in"
+      }
+    },
+    {
+      "kind": "fade",
+      "params": {
+        "start": 15,
+        "end": 30,
+        "type": "in"
+      }
+    }
+  ],
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "MEDIA VIDEO MAKER",
+      "font": "Impact",
+      "size": 40,
+      "color": "#FF0000",
+      "position": "top",
+      "start": 0,
+      "end": 10
+    },
+    {
+      "type": "text",
+      "text": "ПОЛНЫЙ ТЕСТ ФУНКЦИЙ",
+      "font": "Arial",
+      "size": 32,
+      "color": "#FFFFFF",
+      "background": "#00000080",
+      "position": "bottom",
+      "start": 10,
+      "end": 30
+    }
+  ],
+  "outputPath": "max_features_test.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+}

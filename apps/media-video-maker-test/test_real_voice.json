@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "id": "crime1",
+      "src": "/root/media-video-maker-test/Документы Проекта/Криминал материал/crime1.jpg",
+      "type": "image",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "id": "crime2", 
+      "src": "/root/media-video-maker-test/Документы Проекта/Криминал материал/crime2.jpg",
+      "type": "image",
+      "start": 3,
+      "end": 6
+    }
+  ],
+  "tts": {
+    "provider": "kokoro",
+    "voice": "am_onyx",
+    "endpoint": "http://localhost:11402/tts/synthesize"
+  },
+  "ttsText": "This is a test of the real Kokoro voice. The criminal investigation continues with new evidence.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "music": {
+    "src": "/root/media-video-maker-test/Документы Проекта/Криминал материал/crime_music.mp3",
+    "volume": 0.3
+  }
+}

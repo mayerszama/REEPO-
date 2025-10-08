@@ -1,0 +1,42 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 8,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "photo1",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (10).jpeg",
+      "durationSec": 4.0
+    },
+    {
+      "id": "photo2",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (11).jpeg",
+      "durationSec": 4.0
+    }
+  ],
+  "timeline": {
+    "base": [
+      {
+        "type": "video",
+        "file": "[автосгенерированный слайдшоу]"
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "target": "video",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250807_0037_No Prompt Available_loop_01k20hmw2zfzqrgr5xm3sftb72.mp4",
+      "startSec": 2,
+      "endSec": 6,
+      "position": { "x": 100, "y": 200 },
+      "size": { "width": 300, "height": 200 },
+      "opacity": 0.8
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/CRIME_MATERIAL/5bd0ce7d8fca398.mp3",
+  "musicVolumeDb": -12
+}

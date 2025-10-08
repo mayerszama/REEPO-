@@ -1,0 +1,15 @@
+{
+  "name": "mcp-n8n",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "mcp-n8n": "server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "node-fetch": "^3.3.2"
+  }
+}
+
+

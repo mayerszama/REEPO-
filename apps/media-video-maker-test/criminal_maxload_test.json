@@ -1,0 +1,223 @@
+{
+  "files": [
+    {
+      "id": "photo1",
+      "src": "/root/media-video-maker-test/assets/photo_01.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo2", 
+      "src": "/root/media-video-maker-test/assets/photo_02.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo3",
+      "src": "/root/media-video-maker-test/assets/photo_03.jpeg", 
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo4",
+      "src": "/root/media-video-maker-test/assets/photo_04.jpeg",
+      "type": "photo", 
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo5",
+      "src": "/root/media-video-maker-test/assets/photo_05.jpeg",
+      "type": "photo",
+      "download": false, 
+      "duration": 2
+    },
+    {
+      "id": "photo6",
+      "src": "/root/media-video-maker-test/assets/photo_06.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo7", 
+      "src": "/root/media-video-maker-test/assets/photo_07.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo8",
+      "src": "/root/media-video-maker-test/assets/photo_08.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo9",
+      "src": "/root/media-video-maker-test/assets/photo_09.jpeg", 
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo10",
+      "src": "/root/media-video-maker-test/assets/photo_10.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 2
+    },
+    {
+      "id": "photo11",
+      "src": "/root/media-video-maker-test/assets/photo_11.jpeg",
+      "type": "photo", 
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo12",
+      "src": "/root/media-video-maker-test/assets/photo_12.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo13",
+      "src": "/root/media-video-maker-test/assets/photo_13.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo14",
+      "src": "/root/media-video-maker-test/assets/photo_14.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo15",
+      "src": "/root/media-video-maker-test/assets/photo_15.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo16", 
+      "src": "/root/media-video-maker-test/assets/photo_16.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo17",
+      "src": "/root/media-video-maker-test/assets/photo_17.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo18",
+      "src": "/root/media-video-maker-test/assets/photo_18.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo19",
+      "src": "/root/media-video-maker-test/assets/photo_19.jpeg",
+      "type": "photo", 
+      "download": false,
+      "duration": 1.5
+    },
+    {
+      "id": "photo20",
+      "src": "/root/media-video-maker-test/assets/photo_20.jpeg",
+      "type": "photo",
+      "download": false,
+      "duration": 1.5
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "tts": {
+    "provider": "kokoro",
+    "text": "Криминальная история разворачивается перед нашими глазами. Каждая фотография скрывает загадку. Детектив изучает улики одну за другой. Время тикает, а правда становится ближе. Кто виновен в этом преступлении? Следы ведут нас по темным улицам города. Тайна раскрывается медленно, но неотвратимо. Справедливость должна восторжествовать."
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "videoOverlays": [
+    {
+      "type": "effect", 
+      "file": "/root/media-video-maker-test/assets/VHS 01 Effect.mp4",
+      "blendMode": "overlay",
+      "start": 5,
+      "end": 25
+    },
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/VHS 02 Effect.mp4", 
+      "blendMode": "overlay",
+      "start": 30,
+      "end": 50
+    },
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/overlay_arrow.mov",
+      "blendMode": "overlay", 
+      "start": 15,
+      "end": 35
+    }
+  ],
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "КРИМИНАЛЬНОЕ ДЕЛО", 
+      "position": "top",
+      "start": 1,
+      "end": 8,
+      "style": {
+        "fontSize": 48,
+        "color": "#FF0000",
+        "fontFamily": "Arial Bold"
+      }
+    },
+    {
+      "type": "text",
+      "text": "РАССЛЕДОВАНИЕ",
+      "position": "center", 
+      "start": 20,
+      "end": 30,
+      "style": {
+        "fontSize": 42,
+        "color": "#00FFAA", 
+        "fontFamily": "Arial Bold"
+      }
+    },
+    {
+      "type": "text",
+      "text": "ФИНАЛЬНАЯ УЛИКА",
+      "position": "bottom",
+      "start": 45,
+      "end": 55,
+      "style": {
+        "fontSize": 38,
+        "color": "#FFFF00",
+        "fontFamily": "Arial Bold"
+      }
+    }
+  ],
+  "effects": [
+    {
+      "kind": "zoom",
+      "params": {
+        "scale": 1.15,
+        "duration": 2
+      }
+    }
+  ],
+  "width": 1920,
+  "height": 1080
+}

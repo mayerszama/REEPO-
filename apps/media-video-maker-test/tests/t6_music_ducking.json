@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "id": "img",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "durationSec": 12
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -12,
+  "tts": {
+    "provider": "kokoro",
+    "text": "Музыка с дакингом при озвучке."
+  },
+  "ducking": {
+    "enabled": true,
+    "musicDuckDb": 10,
+    "threshold": 0.05,
+    "ratio": 8,
+    "attack": 5,
+    "release": 250
+  },
+  "outputPath": "/root/media-video-maker-test/Видео тесты проекта/t6_duck.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30
+}

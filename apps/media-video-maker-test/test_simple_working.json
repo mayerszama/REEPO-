@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "id": "test_image",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 5
+    }
+  ],
+  "outputPath": "test_video.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+}

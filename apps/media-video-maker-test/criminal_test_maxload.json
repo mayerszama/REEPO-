@@ -1,0 +1,41 @@
+{
+  "files": [
+    { "id": "img01", "src": "/root/media-video-maker-test/assets/CHROME_MATERIAL/soundwhistle1.jpg", "type": "photo", "durationSec": 2 },
+    { "id": "img02", "src": "/root/media-video-maker-test/assets/CHROME_MATERIAL/soundwhistle2.jpg", "type": "photo", "durationSec": 3 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4",
+  "music": "/root/media-video-maker-test/assets/vhs_music.mp3",
+  "musicVolumeDb": -10,
+  "ducking": { "enabled": true, "musicDuckDb": 8, "threshold": 0.05, "ratio": 8, "attack": 5, "release": 250 },
+  "tts": { "provider": "kokoro", "voice": "am_onyx", "format": "wav", "speed": 1.0 },
+  "ttsText": "Криминальный тест. Проверка максимальной нагрузки. Фото, эффекты, музыка, озвучка, субтитры.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "subtitleStyle": { "font": "Arial", "size": 40, "color": "#FFFFFF", "background": "rgba(0,0,0,0.8)", "alignment": "bottom", "marginV": 150, "outline": { "enabled": true, "width": 2, "color": "#000000" } },
+  "effects": [
+    { "kind": "zoom", "startSec": 0, "endSec": 2, "params": { "startScale": 1.1, "endScale": 1.0, "cx": 0.5, "cy": 0.5 }, "target": "img01" },
+    { "kind": "zoom", "startSec": 2, "endSec": 5, "params": { "startScale": 1.1, "endScale": 1.0, "cx": 0.5, "cy": 0.5 }, "target": "img02" }
+  ],
+  "videoOverlays": [
+    { "type": "effect", "file": "/root/media-video-maker-test/assets/VHS_Overlay.mp4", "blendMode": "overlay", "start": 0, "end": 5, "opacity": 0.7, "position": "center", "scale": 1.0 },
+    { "type": "effect", "file": "/root/media-video-maker-test/assets/VHS_Glitch.mp4", "blendMode": "softlight", "start": 0, "end": 5, "opacity": 0.5, "position": "center", "scale": 1.0 },
+    { "type": "effect", "file": "/root/media-video-maker-test/assets/arrow_overlay.mov", "blendMode": "screen", "start": 1, "end": 4, "opacity": 0.9, "position": "center", "scale": 1.0 }
+  ],
+  "textOverlays": [
+    { "type": "text", "text": "КРИМИНАЛЬНЫЙ ТЕСТ", "font": "Arial", "size": 72, "color": "#FF0000", "background": "#000000", "position": "top", "start": 0, "end": 2, "animation": "fade_in" },
+    { "type": "text", "text": "Тест Overlay", "font": "Montserrat", "size": 48, "color": "#FFFFFF", "background": "#121212", "position": "center", "start": 2, "end": 5, "animation": "fade_in" }
+  ],
+  "subtitles": [
+    { "start": 0, "end": 2, "text": "Это субтитры для первого фото." },
+    { "start": 2, "end": 5, "text": "Это субтитры для второго фото." }
+  ]
+}
+<task_progress>
+- [x] Проанализировать пример json-плана
+- [x] Подготовить diff для нового тестового json
+- [x] Создать новый json-файл с нужными параметрами
+- [ ] Кратко отчитаться по формату
+</task_progress>

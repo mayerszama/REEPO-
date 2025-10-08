@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "id": "test_photo_mcp",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 6
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "tts": {
+    "provider": "kokoro",
+    "voice": "default",
+    "text": "This is a test of MCP integration with TTS and video creation"
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true
+}

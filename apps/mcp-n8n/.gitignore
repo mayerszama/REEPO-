@@ -1,0 +1,7 @@
+n8n_data/
+n8n_data_stage/
+postgres_data/
+postgres_data_stage/
+letsencrypt/
+*.log
+*.pem

@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "id": "img01",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img02",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 2
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4",
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -10,
+  "tts": {
+    "provider": "kokoro",
+    "voice": "am_onyx",
+    "text": "Detective Morgan stepped into the rain-soaked alley, neon bleeding across the puddles like spilled secrets. The tip was thin—three names, one burned phone, a timestamp that didn’t fit. But the pattern was there, hiding between the gaps. Schedules don’t lie. People do.",
+    "format": "wav",
+    "speed": 1.0
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true
+}

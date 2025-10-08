@@ -1,0 +1,23 @@
+{
+  "tts": {
+    "provider": "kokoro",
+    "endpoint": "http://kokoro-tts:8001",
+    "voice": "af_heart",
+    "format": "wav",
+    "speed": 1.0
+  },
+  "ttsText": "This is a simple test of the TTS functionality with subtitles.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "subtitleStyle": {
+    "font": "Arial",
+    "size": 24,
+    "color": "#FFFFFF",
+    "background": "#00000080",
+    "alignment": "bottom"
+  },
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4"
+}

@@ -1,0 +1,81 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 20,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "img1",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (1).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img2",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (10).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img3",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (11).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img4",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (12).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img5",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (13).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img6",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (14).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img7",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (15).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img8",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (16).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img9",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (17).jpeg",
+      "durationSec": 2
+    },
+    {
+      "id": "img10",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (18).jpeg",
+      "durationSec": 2
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -8,
+  "ducking": {
+    "enabled": true,
+    "threshold": -20,
+    "ratio": 0.3
+  },
+  "tts": {
+    "provider": "kokoro",
+    "text": "Short narration test for TTS and music.",
+    "voice": "en_male_1"
+  }
+}

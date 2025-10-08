@@ -1,0 +1,46 @@
+{
+  "files": [
+    { "id": "img01", "src": "assets/photo_01.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img02", "src": "assets/photo_02.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img03", "src": "assets/photo_03.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img04", "src": "assets/photo_04.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img05", "src": "assets/photo_05.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img06", "src": "assets/photo_06.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img07", "src": "assets/photo_07.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img08", "src": "assets/photo_08.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img09", "src": "assets/photo_09.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img10", "src": "assets/photo_10.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img11", "src": "assets/photo_11.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img12", "src": "assets/photo_12.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img13", "src": "assets/photo_13.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img14", "src": "assets/photo_14.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img15", "src": "assets/photo_15.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img16", "src": "assets/photo_16.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img17", "src": "assets/photo_17.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img18", "src": "assets/photo_18.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img19", "src": "assets/photo_19.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img20", "src": "assets/photo_20.jpeg", "type": "photo", "durationSec": 3 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationPerPhoto": 3,
+  "outputFormat": "mp4",
+
+  "music": "assets/crime_music.mp3",
+  "musicVolumeDb": -6,
+
+  "effects": [
+    {
+      "kind": "zoom",
+      "startSec": 0,
+      "endSec": 60,
+      "params": {
+        "startScale": 1.2,
+        "endScale": 1.0,
+        "cx": 0.5,
+        "cy": 0.5
+      }
+    }
+  ]
+}

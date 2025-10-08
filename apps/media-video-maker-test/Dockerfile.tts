@@ -1,0 +1,27 @@
+FROM python:3.11-slim
+
+# Устанавливаем системные зависимости
+RUN apt-get update && apt-get install -y \
+    ffmpeg \
+    wget \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Копируем TTS сервер и kokoro модуль
+COPY server/tts_fastapi.py ./server/
+COPY /root/kokoro-venv/lib/python3.12/site-packages/kokoro ./kokoro/
+
+# Устанавливаем Python зависимости
+RUN pip install --no-cache-dir fastapi uvicorn soundfile torch torchaudio
+
+# Копируем голоса и модели
+COPY /root/Kokoro-82M/voices ./voices/
+COPY /root/Kokoro-82M/kokoro-v1_0.pth ./
+COPY /root/Kokoro-82M/config.json ./
+
+# Экспонируем порт
+EXPOSE 8001
+
+# Запускаем сервер
+CMD ["python", "-m", "uvicorn", "server.tts_fastapi:app", "--host", "0.0.0.0", "--port", "8001"]

@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  kokoro-tts:
+    image: ghcr.io/kokoro-ai/kokoro-tts:latest
+    ports:
+      - "11402:8000"
+    volumes:
+      - ./kokoro-v1.0.onnx:/app/models/kokoro-v1.0.onnx:ro
+      - ./tts/voices-v1.0.bin:/app/models/voices-v1.0.bin:ro
+    environment:
+      - MODEL_PATH=/app/models/kokoro-v1.0.onnx
+      - VOICES_PATH=/app/models/voices-v1.0.bin
+    restart: unless-stopped

@@ -1,0 +1,37 @@
+{
+  "files": [
+    {
+      "id": "img1",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 3
+    },
+    {
+      "id": "img2",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 3
+    }
+  ],
+  "tts": {
+    "provider": "openai"
+  },
+  "ttsText": "This is a complex test of the media video system. We are checking video creation with TTS and subtitles.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "effects": [
+    {
+      "kind": "zoom",
+      "startSec": 0,
+      "endSec": 3,
+      "params": {
+        "startScale": 1.0,
+        "endScale": 1.1
+      }
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4"
+}

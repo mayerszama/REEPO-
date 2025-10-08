@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "id": "img",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "durationSec": 8
+    }
+  ],
+  "tts": {
+    "provider": "kokoro",
+    "text": "Проверка субтитров через транскрипцию"
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "outputPath": "/root/media-video-maker-test/Видео тесты проекта/t4_tts_stt.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30
+}

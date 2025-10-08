@@ -1,0 +1,178 @@
+{
+  "files": [
+    { "id": "img01", "src": "assets/photo_01.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img02", "src": "assets/photo_02.jpeg", "type": "photo", "durationSec": 3 },
+    { "id": "img03", "src": "assets/photo_03.jpeg", "type": "photo", "durationSec": 4 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationPerPhoto": 2,
+  "outputFormat": "mp4",
+
+  "music": "/assets/nature_ambient.mp3",
+  "musicVolumeDb": -6,
+  "ducking": {
+    "enabled": true,
+    "musicDuckDb": 8,
+    "threshold": 0.05,
+    "ratio": 8,
+    "attack": 5,
+    "release": 250
+  },
+
+  "voiceFile": "assets/final_voice.wav",
+
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "subtitleStyle": {
+    "font": "Arial",
+    "size": 36,
+    "color": "#FFFFFF",
+    "background": "#00000080",
+    "outline": {
+      "enabled": true,
+      "width": 2,
+      "color": "#000000"
+    },
+    "alignment": "bottom",
+    "marginV": 100
+  },
+
+  "effects": [
+    {
+      "kind": "zoom",
+      "startSec": 0,
+      "endSec": 4,
+      "params": {
+        "startScale": 1.0,
+        "endScale": 1.2,
+        "cx": 0.5,
+        "cy": 0.5
+      }
+    },
+    {
+      "kind": "fade",
+      "startSec": 0,
+      "endSec": 2,
+      "params": {
+        "type": "in",
+        "duration": 2,
+        "start": 0
+      }
+    },
+    {
+      "kind": "vhs",
+      "startSec": 5,
+      "endSec": 12,
+      "params": {
+        "noise": 15,
+        "chroma": 1.5,
+        "contrast": 1.1,
+        "saturation": 1.2
+      }
+    },
+    {
+      "kind": "retro",
+      "startSec": 8,
+      "endSec": 15,
+      "params": {
+        "vignette": 0.8,
+        "grain": 3,
+        "saturation": 0.9,
+        "contrast": 1.1,
+        "gamma": 0.95
+      }
+    }
+  ],
+
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "/assets/vhs_overlay.mp4",
+      "blendMode": "overlay",
+      "start": 5,
+      "end": 12,
+      "opacity": 0.7,
+      "position": "center",
+      "scale": 1.0,
+      "rotation": 0
+    },
+    {
+      "type": "effect",
+      "file": "/assets/arrow_indicator.mov",
+      "blendMode": "screen",
+      "start": 2,
+      "end": 5,
+      "opacity": 0.9,
+      "position": "top",
+      "scale": 0.8,
+      "rotation": 45
+    }
+  ],
+
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "MOUNTAIN ADVENTURE",
+      "font": "Impact",
+      "size": 72,
+      "color": "#FFFFFF",
+      "background": "#00000080",
+      "position": "top",
+      "start": 0,
+      "end": 5,
+      "animation": "fade_in"
+    },
+    {
+      "type": "text",
+      "text": "Experience Nature's Majesty",
+      "font": "Arial",
+      "size": 48,
+      "color": "#FFFF00",
+      "background": "transparent",
+      "position": "center",
+      "start": 3,
+      "end": 8,
+      "animation": "zoom_in"
+    },
+    {
+      "type": "text",
+      "text": "Breathtaking Views Await",
+      "font": "Times New Roman",
+      "size": 36,
+      "color": "#00FF00",
+      "background": "#00000060",
+      "position": "bottom",
+      "start": 6,
+      "end": 12,
+      "animation": "slide_up"
+    },
+    {
+      "type": "text",
+      "text": "Discover the Peaks",
+      "font": "Helvetica",
+      "size": 42,
+      "color": "#FF4500",
+      "background": "transparent",
+      "position": "left",
+      "start": 9,
+      "end": 15,
+      "animation": "slide_right"
+    }
+  ],
+
+  "lut": {
+    "file": "/assets/warm_sunset.cube",
+    "intensity": 0.6
+  },
+
+  "groups": [
+    { "group": "intro", "durationSec": 5 },
+    { "group": "main", "durationSec": 10 }
+  ],
+
+  "webhook": {
+    "url": "https://example.com/webhook"
+  }
+}

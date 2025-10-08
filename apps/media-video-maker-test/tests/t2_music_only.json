@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "id": "img",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "durationSec": 10
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -10,
+  "outputPath": "/root/media-video-maker-test/Видео тесты проекта/t2_music.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30
+}

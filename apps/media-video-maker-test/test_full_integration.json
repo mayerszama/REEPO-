@@ -1,0 +1,61 @@
+{
+  "files": [
+    {
+      "id": "test_photo_full_01",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 4
+    },
+    {
+      "id": "test_photo_full_02",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 4
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "tts": {
+    "provider": "kokoro",
+    "voice": "default",
+    "text": "This is a comprehensive test of the full video creation pipeline with TTS, effects, and overlays"
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "effects": [
+    {
+      "kind": "zoom",
+      "startSec": 0,
+      "endSec": 4,
+      "params": {
+        "startScale": 1.0,
+        "endScale": 1.1,
+        "cx": 0.5,
+        "cy": 0.5
+      }
+    }
+  ],
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "FULL PIPELINE TEST",
+      "position": "top",
+      "font": "Arial",
+      "size": 36,
+      "color": "#FF0000",
+      "start": 0,
+      "end": 8
+    }
+  ],
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/overlay_arrow.mov",
+      "blendMode": "screen",
+      "start": 2,
+      "end": 6,
+      "opacity": 0.7
+    }
+  ]
+}

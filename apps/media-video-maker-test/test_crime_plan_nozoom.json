@@ -1,0 +1,87 @@
+{
+  "files": [
+    {
+      "id": "img01",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "durationSec": 1
+    },
+    {
+      "id": "img02",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 1
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4",
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -10,
+  "tts": {
+    "provider": "none",
+    "voice": "am_onyx",
+    "text": "Detective Morgan stepped into the rain-soaked alley, neon bleeding across the puddles like spilled secrets. The tip was thin—three names, one burned phone, a timestamp that didn’t fit. But the pattern was there, hiding between the gaps... the city would finally tell the truth.",
+    "format": "wav",
+    "speed": 1.0
+  },
+  "transcribeAudio": false,
+  "burnSubtitles": false,
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/VHS 01 Effect.mp4",
+      "startSec": 0,
+      "endSec": 90,
+      "opacity": 0.6,
+      "blendMode": "overlay"
+    },
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/VHS 02 Effect.mp4",
+      "startSec": 0,
+      "endSec": 90,
+      "opacity": 0.5,
+      "blendMode": "softlight"
+    },
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/overlay_arrow.mov",
+      "startSec": 0,
+      "endSec": 3,
+      "opacity": 0.9,
+      "blendMode": "screen"
+    }
+  ],
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "HOSPITAL CASE – INTERNAL ACCESS",
+      "position": "top",
+      "startSec": 0,
+      "endSec": 5,
+      "style": {
+        "font": "Arial",
+        "size": 90,
+        "color": "#FFFFFF",
+        "background": "#000000",
+        "outlineWidth": 6
+      }
+    },
+    {
+      "type": "text",
+      "text": "CONFIDENTIAL FILE – DO NOT DISTRIBUTE",
+      "position": "bottom",
+      "startSec": 0,
+      "endSec": 5,
+      "style": {
+        "font": "Montserrat",
+        "size": 48,
+        "color": "#121212",
+        "background": "#FFFFFF",
+        "outlineWidth": 0
+      }
+    }
+  ]
+}

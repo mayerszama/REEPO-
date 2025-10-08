@@ -1,0 +1,264 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 30,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "crime_photo_1",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_01.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_2", 
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_02.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_3",
+      "type": "photo", 
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_03.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_4",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_04.jpeg", 
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_5",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_05.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_6",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_06.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_7",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_07.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_8",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_08.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_9",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_09.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_10",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_10.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_11",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_11.jpeg",
+      "durationSec": 2.5
+    },
+    {
+      "id": "crime_photo_12",
+      "type": "photo",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_12.jpeg",
+      "durationSec": 2.5
+    }
+  ],
+  "timeline": {
+    "base": [
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_01.jpeg",
+        "start": 0,
+        "end": 2.5
+      },
+      {
+        "type": "photo", 
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_02.jpeg",
+        "start": 2.5,
+        "end": 5.0
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_03.jpeg",
+        "start": 5.0,
+        "end": 7.5
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_04.jpeg",
+        "start": 7.5,
+        "end": 10.0
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_05.jpeg",
+        "start": 10.0,
+        "end": 12.5
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_06.jpeg",
+        "start": 12.5,
+        "end": 15.0
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_07.jpeg",
+        "start": 15.0,
+        "end": 17.5
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_08.jpeg",
+        "start": 17.5,
+        "end": 20.0
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_09.jpeg",
+        "start": 20.0,
+        "end": 22.5
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_10.jpeg",
+        "start": 22.5,
+        "end": 25.0
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_11.jpeg",
+        "start": 25.0,
+        "end": 27.5
+      },
+      {
+        "type": "photo",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/photo_12.jpeg",
+        "start": 27.5,
+        "end": 30.0
+      }
+    ],
+    "overlays": [
+      {
+        "type": "effect",
+        "file": "/root/media-video-maker-test/assets/VHS 01 Effect.mp4",
+        "blendMode": "overlay",
+        "start": 0,
+        "end": 30,
+        "opacity": 0.3
+      },
+      {
+        "type": "effect",
+        "file": "/root/media-video-maker-test/assets/VHS 02 Effect.mp4", 
+        "blendMode": "screen",
+        "start": 10,
+        "end": 20,
+        "opacity": 0.2
+      }
+    ]
+  },
+  "effects": [
+    {
+      "kind": "zoom",
+      "params": {
+        "scale": 1.1,
+        "duration": 2.5,
+        "start": 0
+      }
+    },
+    {
+      "kind": "fade",
+      "params": {
+        "type": "in",
+        "duration": 0.5,
+        "start": 0
+      }
+    },
+    {
+      "kind": "fade",
+      "params": {
+        "type": "out", 
+        "duration": 0.5,
+        "start": 29.5
+      }
+    }
+  ],
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "DETECTIVE MORGAN'S",
+      "font": "Impact",
+      "size": 60,
+      "color": "#FF0000",
+      "background": "#00000080",
+      "position": "top",
+      "start": 0,
+      "end": 3,
+      "animation": "fade_in"
+    },
+    {
+      "type": "text", 
+      "text": "FINAL CASE",
+      "font": "Impact",
+      "size": 60,
+      "color": "#FF0000",
+      "background": "#00000080",
+      "position": "top",
+      "start": 3,
+      "end": 6,
+      "animation": "slide_down"
+    },
+    {
+      "type": "text",
+      "text": "A CRIME THRILLER",
+      "font": "Arial",
+      "size": 40,
+      "color": "#FFFFFF",
+      "background": "#00000060",
+      "position": "bottom",
+      "start": 25,
+      "end": 30,
+      "animation": "zoom_in"
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/background_music.mp3",
+  "tts": {
+    "provider": "kokoro",
+    "text": "The rain hammered against the windows of the abandoned warehouse as Detective Sarah Morgan stepped through the broken door. Her flashlight cut through the darkness, revealing dust particles dancing in the beam. This was where it all began - where the trail of evidence led to the most dangerous criminal she had ever pursued. The warehouse floor was littered with old newspapers, rusted machinery, and something else - blood. Not fresh, but enough to tell a story of violence that had occurred weeks ago. Morgan's heart raced as she followed the crimson trail deeper into the building. In the corner, she found what she was looking for - a hidden compartment behind a false wall. Inside lay a collection of photographs, each one more disturbing than the last. These were the victims, their faces frozen in expressions of terror. The killer had been documenting his work, creating a macabre gallery of his crimes. Morgan's radio crackled to life. Detective Morgan, we've found another body downtown. Same MO as the others. Her partner's voice was tense, urgent. The killer was still active, still hunting. Time was running out.",
+    "voice": "en_male_1",
+    "speed": 0.9,
+    "pitch": 0
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "subtitleStyle": {
+    "font": "Arial",
+    "size": 24,
+    "color": "#FFFFFF",
+    "background": "#00000080",
+    "position": "bottom"
+  },
+  "ducking": {
+    "enabled": true,
+    "musicDuckDb": 8,
+    "threshold": 0.05,
+    "ratio": 8,
+    "attack": 5,
+    "release": 250
+  }
+}

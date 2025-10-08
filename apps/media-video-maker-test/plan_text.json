@@ -1,0 +1,19 @@
+{
+  "files": [
+    { "id": "img01", "src": "/root/media-video-maker-test/assets/images/01.jpg", "type": "photo", "durationSec": 3 },
+    { "id": "img02", "src": "/root/media-video-maker-test/assets/images/02.jpg", "type": "photo", "durationSec": 3 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4",
+  "tts": { "provider": "none" },
+  "transcribeAudio": false,
+  "burnSubtitles": false,
+  "textOverlays": [
+    { "type": "text", "text": "HOSPITAL CASE – INTERNAL ACCESS", "position": "top", "start": 0, "end": 3,
+      "style": { "font": "Arial", "size": 72, "color": "#FFFFFF", "background": "#000000", "outlineWidth": 6 } },
+    { "type": "text", "text": "CONFIDENTIAL FILE – DO NOT DISTRIBUTE", "position": "bottom", "start": 0, "end": 3,
+      "style": { "font": "Montserrat", "size": 48, "color": "#121212", "background": "#FFFFFF", "outlineWidth": 0 } }
+  ]
+}

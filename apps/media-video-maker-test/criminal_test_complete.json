@@ -1,0 +1,46 @@
+{
+  "files": [
+    { "id": "img01", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044.jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img02", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (1).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img03", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (2).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img04", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (3).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img05", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (4).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img06", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (5).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img07", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (6).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img08", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (7).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img09", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (8).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img10", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (9).jpeg", "type": "photo", "durationSec": 1 },
+    { "id": "img11", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (10).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img12", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (11).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img13", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (12).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img14", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (13).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img15", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (14).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img16", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (15).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img17", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_565pit_202508160044 (16).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img18", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044.jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img19", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (1).jpeg", "type": "photo", "durationSec": 2 },
+    { "id": "img20", "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/image_5656pit_202508160044 (2).jpeg", "type": "photo", "durationSec": 2 }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "outputFormat": "mp4",
+  "music": "/root/media-video-maker-test/assets/crime_music.mp3",
+  "musicVolumeDb": -10,
+  "ducking": { "enabled": true, "musicDuckDb": 8, "threshold": 0.05, "ratio": 8, "attack": 5, "release": 250 },
+  "tts": { "provider": "kokoro", "voice": "am_onyx", "format": "wav", "speed": 1.0 },
+  "ttsText": "Detective Morgan stepped into the rain-soaked alley, neon bleeding across the puddles like spilled secrets. The tip was thin—three names, one burned phone, a timestamp that didn't fit. But the pattern was there, hiding between the gaps: the missing medic, the forged invoice, the camera that blinked at 02:13 and never woke again. He replayed the footage in his head—the shadow that paused, then drifted left, the kind of hesitation you only see in professionals. Someone was testing the perimeter, not avoiding it. That meant they were inside the system. He checked the bag: single glove, no prints, the faint iodine scent of hospital storage. The case wasn't about greed—it was about access. Access buys silence; silence buys time. On the third floor, a window faced the ambulance dock. From there, you could watch a life vanish without moving a step. Morgan marked the map: two entry points, one decoy route, and a dead drop disguised as a fire inspection tag. He didn't need a confession. He needed the schedule. Schedules don't lie. People do. And tonight, the city would finally tell the truth.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "subtitleStyle": { "font": "Arial", "size": 40, "color": "#FFFFFF", "background": "rgba(0,0,0,0.8)", "alignment": "bottom", "marginV": 150, "outline": { "enabled": true, "width": 2, "color": "#000000" } },
+  "effects": [ { "kind": "zoom", "startSec": 0, "endSec": 9999, "params": { "startScale": 1.05, "endScale": 1.0, "cx": 0.5, "cy": 0.5 } } ],
+  "videoOverlays": [
+    { "type": "effect", "file": "/root/media-video-maker-test/assets/VHS 01 Effect.mp4", "blendMode": "overlay", "start": 0, "end": 90, "opacity": 0.6, "position": "center", "scale": 1.0 },
+    { "type": "effect", "file": "/root/media-video-maker-test/assets/VHS 02 Effect.mp4", "blendMode": "softlight", "start": 0, "end": 90, "opacity": 0.5, "position": "center", "scale": 1.0 },
+    { "type": "effect", "file": "/root/media-video-maker-test/assets/overlay_arrow.mov", "blendMode": "screen", "start": 0, "end": 3, "opacity": 0.9, "position": "center", "scale": 1.0 }
+  ],
+  "textOverlays": [
+    { "type": "text", "text": "HOSPITAL CASE – INTERNAL ACCESS", "font": "Arial", "size": 72, "color": "#FFFFFF", "background": "#000000", "position": "top", "start": 0, "end": 5, "animation": "fade_in" },
+    { "type": "text", "text": "CONFIDENTIAL FILE – DO NOT DISTRIBUTE", "font": "Montserrat", "size": 48, "color": "#121212", "background": "#FFFFFF", "position": "bottom", "start": 0, "end": 5, "animation": "fade_in" }
+  ]
+}

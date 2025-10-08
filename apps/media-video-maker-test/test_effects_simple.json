@@ -1,0 +1,86 @@
+{
+  "files": [
+    {
+      "id": "crime1",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250808_1322_Eerie Hospital Encounter_simple_compose_01k24fsxbjer0911vntx9hmmyq.mp4",
+      "type": "video",
+      "trimStart": 0,
+      "trimEnd": 6
+    },
+    {
+      "id": "crime2", 
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250808_1327_Haunted Hospital Escape_simple_compose_01k24g456kfeer8b44ntk0154v.mp4",
+      "type": "video",
+      "trimStart": 0,
+      "trimEnd": 6
+    },
+    {
+      "id": "crime3",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250808_1337_Basement Escape Panic_simple_compose_01k24gn0wmf95sxmt2wdb7fh7h.mp4", 
+      "type": "video",
+      "trimStart": 0,
+      "trimEnd": 6
+    },
+    {
+      "id": "crime4",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250808_1322_Eerie Hospital Encounter_simple_compose_01k24fsxbmeq2bzpsqvzzwptk2.mp4",
+      "type": "video", 
+      "trimStart": 0,
+      "trimEnd": 6
+    },
+    {
+      "id": "crime5",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250808_1327_Haunted Hospital Escape_simple_compose_01k24g456tf0tbn8q4c6epxmft.mp4",
+      "type": "video",
+      "trimStart": 0,
+      "trimEnd": 6
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/background_music.mp3",
+  "tts": {
+    "provider": "kokoro",
+    "endpoint": "http://127.0.0.1:8081/tts/synthesize"
+  },
+  "ttsText": "The shadows whispered secrets in the abandoned hospital. Detective Sarah Morgan followed the trail of blood through empty corridors. Each step echoed with the weight of unsolved mysteries. The truth lay buried beneath layers of deception and fear.",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "effects": [
+    {
+      "kind": "fade",
+      "params": {
+        "type": "in",
+        "duration": 1,
+        "start": 0
+      }
+    }
+  ],
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "/root/media-video-maker-test/assets/VHS 01 Effect.mp4",
+      "blendMode": "overlay",
+      "start": 5,
+      "end": 10,
+      "opacity": 0.7
+    }
+  ],
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "CONFIDENTIAL",
+      "font": "Impact",
+      "size": 40,
+      "color": "#FF0000",
+      "background": "#00000080",
+      "position": "top",
+      "start": 0,
+      "end": 3,
+      "animation": "fade_in"
+    }
+  ],
+  "output": {
+    "path": "/root/media-video-maker-test/out/criminal_test_30sec_fixed.mp4",
+    "resolution": "720p",
+    "fps": 30
+  }
+}

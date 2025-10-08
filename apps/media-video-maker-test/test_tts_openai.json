@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "id": "test_photo_02",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "durationSec": 5
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "tts": {
+    "provider": "openai",
+    "voice": "alloy",
+    "text": "This is a test of OpenAI TTS with different voice models"
+  },
+  "transcribeAudio": true,
+  "burnSubtitles": true
+}

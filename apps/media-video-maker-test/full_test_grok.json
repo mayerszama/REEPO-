@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "id": "scene1",
+      "src": "/root/media-video-maker-test/assets/images/01.jpg",
+      "type": "photo",
+      "trimStart": 0,
+      "trimEnd": 8
+    },
+    {
+      "id": "scene2",
+      "src": "/root/media-video-maker-test/assets/images/02.jpg",
+      "type": "photo",
+      "trimStart": 0,
+      "trimEnd": 6
+    }
+  ],
+  "tts": {
+    "provider": "kokoro",
+    "text": "Это полное тестирование всех функций Media Video Maker. Проверяем: озвучка с Kokoro, субтитры с Whisper, текст и видео оверлеи, эффекты VHS. Видео обрезается по длительности озвучки.",
+    "voice": "en_female_1"
+  },
+  "music": "audio/background_music.mp3",
+  "transcribeAudio": true,
+  "burnSubtitles": true,
+  "effects": [
+    {
+      "kind": "vhs",
+      "params": {
+        "type": "old_tape",
+        "intensity": 0.7,
+        "start": 2,
+        "end": 12
+      }
+    }
+  ],
+  "textOverlays": [
+    {
+      "type": "text",
+      "text": "DETECTIVE MORGAN",
+      "font": "Impact",
+      "size": 48,
+      "color": "#FF0000",
+      "position": "top",
+      "start": 0,
+      "end": 4,
+      "animation": "fade_in"
+    },
+    {
+      "type": "text",
+      "text": "POLICE INVESTIGATION",
+      "font": "Arial",
+      "size": 32,
+      "color": "#FFFFFF",
+      "background": "#00000080",
+      "position": "bottom",
+      "start": 8,
+      "end": 14,
+      "animation": "slide_up"
+    }
+  ],
+  "videoOverlays": [
+    {
+      "type": "effect",
+      "file": "assets/vhs_effect.mp4",
+      "blendMode": "screen",
+      "start": 0,
+      "end": 15,
+      "opacity": 0.5,
+      "position": "center"
+    }
+  ],
+  "outputPath": "output/grok_full_test.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "quality": "high"
+}

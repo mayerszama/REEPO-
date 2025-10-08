@@ -1,0 +1,51 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSec": 10,
+  "outputFormat": "mp4",
+  "files": [
+    {
+      "id": "main_video",
+      "type": "video",
+      "src": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250807_0037_No Prompt Available_loop_01k20hmw2zfzqrgr5xm3sftb72.mp4",
+      "trimStart": 0,
+      "trimEnd": 10
+    }
+  ],
+  "timeline": {
+    "base": [
+      {
+        "type": "video",
+        "file": "/root/media-video-maker-test/assets/CRIME_MATERIAL/20250807_0037_No Prompt Available_loop_01k20hmw2zfzqrgr5xm3sftb72.mp4"
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "target": "top",
+      "text": "CRIMINAL TEST VIDEO",
+      "startSec": 0,
+      "endSec": 10,
+      "position": { "x": 0, "y": 100 },
+      "style": {
+        "size": 48,
+        "color": "#FF0000",
+        "fontWeight": "bold"
+      }
+    }
+  ],
+  "music": "/root/media-video-maker-test/assets/background_music.mp3",
+  "tts": {
+    "provider": "kokoro",
+    "voice": "en_male_2",
+    "speed": 0.9,
+    "pitch": -2,
+    "volume": 1.2,
+    "format": "mp3"
+  },
+  "ttsText": "This is a test video for criminal content. Testing TTS and music features.",
+  "transcribeAudio": false,
+  "burnSubtitles": false,
+  "musicVolumeDb": -12
+}
