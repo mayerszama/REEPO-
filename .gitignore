@@ -1,0 +1,42 @@
+# Folders
+node_modules/
+dist/
+assets/
+out/
+output/
+apps/media-video-maker-test/Видео тесты проекта/
+n8n_data/
+n8n_data_stage/
+postgres_data/
+postgres_data_stage/
+letsencrypt/
+
+# Media/binaries
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.flac
+*.srt
+*.ass
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.cube
+*.onnx
+*.bin
+*.zip
+*.tgz
+*.tar.gz
+*.log
+
+# Models
+Kokoro-82M/
+voices-v1.0.bin
+kokoro-v1.0.onnx
+
+# Keys
+*.pem
+deploy_key*
